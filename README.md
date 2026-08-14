@@ -1,6 +1,8 @@
 # jianjie
 # 改造说明：从 ITom 作品集 → 个人简介 3D 走廊网站
 
+启动命令：
+npm run dev
 ## 一、本次改造做了什么
 
 原项目是 Tomasz "ITom" Szmajda 的英文 3D 作品集（4 扇门：Gallery / Studio / About / Contact，数据来自 Sanity CMS，含 PostHog 统计与 Google 字体）。
