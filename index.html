@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preload" as="image" href="/textures/paper-texture.webp" type="image/webp" fetchpriority="high" crossorigin="anonymous">
+  <link rel="icon" type="image/png" href="/favico.png" />
+  <link rel="apple-touch-icon" href="/favico.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fafafa" />
+
+  <!-- SEO Meta Tags -->
+  <title>我的名字 — 个人简介站</title>
+  <meta name="description"
+    content="一个本地运行的交互式 3D 个人简介网站：个人简介、竞赛、技能、学生干部经历与关于。" />
+  <meta name="author" content="我的名字" />
+  <meta name="keywords" content="个人简介, 个人网站, 3D 网站, React Three Fiber, 竞赛, 技能" />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="我的名字 — 个人简介站" />
+  <meta property="og:description"
+    content="一个本地运行的交互式 3D 个人简介网站：个人简介、竞赛、技能、学生干部经历与关于。" />
+
+  <style>
+    /* 语义化 SEO 文本隐藏：对屏幕阅读器可见，对用户不可见 */
+    .sr-only-seo {
+      position: absolute !important;
+      width: 1px !important;
+      height: 1px !important;
+      padding: 0 !important;
+      margin: -1px !important;
+      overflow: hidden !important;
+      clip: rect(0, 0, 0, 0) !important;
+      white-space: nowrap !important;
+      border: 0 !important;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- SEO/无障碍兜底内容 -->
+  <div id="seo-content" class="sr-only-seo">
+    <header>
+      <h1>我的名字 — 个人简介站</h1>
+      <p>一个交互式 3D 个人简介网站，通过走廊中的五扇门进入不同板块：个人简介、竞赛、技能、学生干部经历、关于。</p>
+    </header>
+  </div>
+
+  <noscript>
+    请启用 JavaScript 以体验我的交互式 3D 个人简介网站。
+  </noscript>
+
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
